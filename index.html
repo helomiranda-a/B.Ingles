@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>B.Inglês — Aulas Particulares de Inglês</title>
+
+    <meta name="description"
+        content="Aulas particulares de inglês com professores nativos. Presencial ou online, com foco em conversação, TOEFL e IELTS.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        :root {
+            --navy: #071a3a;
+            --navy-2: #0c2854;
+            --red: #b21f2d;
+            --red-dark: #8f1723;
+            --cream: #f8f7f3;
+            --white: #ffffff;
+            --text: #182235;
+            --muted: #687184;
+            --border: #e5e7eb;
+            --gold: #c6a15b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.6;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1180px, 90%);
+            margin: auto;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            position: absolute;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 20;
+            padding: 25px 0;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: #e33a47;
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .menu a {
+            opacity: .9;
+            transition: .2s;
+        }
+
+        .menu a:hover {
+            opacity: 1;
+        }
+
+        .nav-btn {
+            background: white;
+            color: var(--navy);
+            padding: 12px 20px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 720px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                linear-gradient(90deg, rgba(5, 19, 43, .96) 0%, rgba(5, 19, 43, .80) 45%, rgba(5, 19, 43, .15) 100%),
+                url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2000&q=85") center/cover;
+        }
+
+        .hero-content {
+            color: white;
+            max-width: 680px;
+            padding-top: 70px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin-bottom: 22px;
+            color: #e7c978;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 30px;
+            height: 1px;
+            background: #e7c978;
+        }
+
+        h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(48px, 6vw, 76px);
+            line-height: 1.02;
+            font-weight: 500;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            max-width: 560px;
+            font-size: 19px;
+            line-height: 1.7;
+            color: rgba(255,255,255,.84);
+            margin-bottom: 34px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: .25s;
+        }
+
+        .btn-primary {
+            background: var(--red);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--red-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid rgba(255,255,255,.45);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,.1);
+        }
+
+        /* ================= TRUST BAR ================= */
+
+        .trust {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 25px 0;
+        }
+
+        .trust-item {
+            text-align: center;
+            padding: 8px 15px;
+            border-right: 1px solid var(--border);
+        }
+
+        .trust-item:last-child {
+            border-right: none;
+        }
+
+        .trust-item strong {
+            display: block;
+            font-size: 14px;
+            color: var(--navy);
+            margin-bottom: 3px;
+        }
+
+        .trust-item span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* ================= INTRO ================= */
+
+        .intro {
+            padding: 110px 0;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: .85fr 1.15fr;
+            gap: 100px;
+            align-items: center;
+        }
+
+        .section-label {
+            color: var(--red);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(38px, 4vw, 54px);
+            line-height: 1.12;
+            font-weight: 500;
+            color: var(--navy);
+            margin-bottom: 20px;
+        }
+
+        .intro-text p {
+            color: var(--muted);
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+
+        .quote-line {
+            border-left: 3px solid var(--red);
+            padding-left: 20px;
+            font-family: "Playfair Display", serif;
+            font-size: 22px;
+            color: var(--navy);
+        }
+
+        .intro-image {
+            position: relative;
+        }
+
+        .intro-image img {
+            height: 530px;
+            object-fit: cover;
+        }
+
+        .image-note {
+            position: absolute;
+            bottom: 25px;
+            left: -25px;
+            background: var(--navy);
+            color: white;
+            padding: 22px 25px;
+            max-width: 230px;
+        }
+
+        .image-note strong {
+            display: block;
+            font-family: "Playfair Display", serif;
+            font-size: 21px;
+            margin-bottom: 5px;
+        }
+
+        .image-note span {
+            font-size: 12px;
+            color: rgba(255,255,255,.7);
+        }
+
+        /* ================= OBJECTIVES ================= */
+
+        .objectives {
+            background: var(--cream);
+            padding: 100px 0;
+        }
+
+        .section-heading {
+            max-width: 680px;
+            margin-bottom: 55px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 580px;
+        }
+
+        .objective-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .objective {
+            background: white;
+            padding: 35px 28px;
+            min-height: 250px;
+            border: 1px solid #ecebe6;
+            transition: .25s;
+        }
+
+        .objective:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(7,26,58,.08);
+        }
+
+        .objective-number {
+            color: var(--red);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 55px;
+        }
+
+        .objective h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .objective p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* ================= DIFFERENTIALS ================= */
+
+        .differentials {
+            padding: 110px 0;
+        }
+
+        .differentials-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .features {
+            margin-top: 35px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 18px;
+            padding: 22px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .feature-number {
+            color: var(--red);
+            font-weight: 700;
+            font-size: 13px;
+        }
+
+        .feature h3 {
+            font-size: 16px;
+            margin-bottom: 4px;
+            color: var(--navy);
+        }
+
+        .feature p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .feature-image img {
+            height: 570px;
+            object-fit: cover;
+        }
+
+        /* ================= LOCATIONS ================= */
+
+        .locations {
+            background: var(--navy);
+            color: white;
+            padding: 90px 0;
+        }
+
+        .locations h2 {
+            color: white;
+        }
+
+        .locations .section-heading p {
+            color: rgba(255,255,255,.65);
+        }
+
+        .cities {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .city {
+            border: 1px solid rgba(255,255,255,.18);
+            padding: 12px 20px;
+            font-size: 13px;
+        }
+
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 50px;
+        }
+
+        .location-card {
+            border-top: 1px solid rgba(255,255,255,.18);
+            padding-top: 25px;
+        }
+
+        .location-card h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .location-card p {
+            color: rgba(255,255,255,.65);
+            font-size: 14px;
+        }
+
+        /* ================= PLANS ================= */
+
+        .plans {
+            padding: 110px 0;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            margin-top: 50px;
+        }
+
+        .plan {
+            border: 1px solid var(--border);
+            padding: 40px;
+            position: relative;
+        }
+
+        .plan.featured {
+            border: 2px solid var(--navy);
+        }
+
+        .plan-tag {
+            position: absolute;
+            top: -13px;
+            left: 25px;
+            background: var(--navy);
+            color: white;
+            padding: 5px 12px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .plan h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 30px;
+            color: var(--navy);
+            margin-bottom: 7px;
+        }
+
+        .plan-description {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .price {
+            font-size: 39px;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .price small {
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--muted);
+        }
+
+        .plan-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .plan-list li {
+            padding: 8px 0;
+            font-size: 14px;
+            color: var(--muted);
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .plan-list li::before {
+            content: "✓";
+            color: var(--red);
+            font-weight: 700;
+            margin-right: 9px;
+        }
+
+        .plan-full {
+            margin-top: 35px;
+            padding-top: 35px;
+            border-top: 1px solid var(--border);
+        }
+
+        .plan-full strong {
+            color: var(--navy);
+        }
+
+        .plan-full p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        /* ================= TESTIMONIALS ================= */
+
+        .testimonials {
+            background: var(--cream);
+            padding: 110px 0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 35px;
+            border: 1px solid #ebe9e4;
+        }
+
+        .stars {
+            color: var(--gold);
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .testimonial blockquote {
+            font-family: "Playfair Display", serif;
+            font-size: 18px;
+            line-height: 1.55;
+            color: var(--navy);
+            margin-bottom: 28px;
+        }
+
+        .person {
+            border-top: 1px solid var(--border);
+            padding-top: 17px;
+        }
+
+        .person strong {
+            display: block;
+            color: var(--navy);
+            font-size: 14px;
+        }
+
+        .person span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* ================= CTA ================= */
+
+        .cta {
+            padding: 100px 0;
+            background:
+                linear-gradient(90deg, rgba(7,26,58,.96), rgba(7,26,58,.83)),
+                url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=80") center/cover;
+            color: white;
+        }
+
+        .cta-inner {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .cta h2 {
+            color: white;
+            max-width: 650px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: rgba(255,255,255,.7);
+            max-width: 600px;
+        }
+
+        .cta .btn {
+            white-space: nowrap;
+        }
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            padding: 90px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 80px;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: var(--muted);
+            margin-bottom: 25px;
+        }
+
+        .phone {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        form {
+            display: grid;
+            gap: 14px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            border: 1px solid var(--border);
+            padding: 15px;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            background: #fff;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: var(--navy);
+        }
+
+        textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #041329;
+            color: white;
+            padding: 35px 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        footer p {
+            color: rgba(255,255,255,.5);
+            font-size: 12px;
+        }
+
+        .footer-logo {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .footer-logo span {
+            color: #e33a47;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media (max-width: 900px) {
+
+            .menu a:not(.nav-btn) {
+                display: none;
+            }
+
+            .trust-grid,
+            .objective-grid,
+            .locations-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .intro-grid,
+            .differentials-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .intro-image img,
+            .feature-image img {
+                height: 450px;
+            }
+
+            .image-note {
+                left: 15px;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .plans-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .hero {
+                min-height: 680px;
+            }
+
+            .hero-content {
+                padding-top: 70px;
+            }
+
+            h1 {
+                font-size: 46px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .trust-grid,
+            .objective-grid,
+            .locations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-item {
+                border-right: none;
+                border-bottom: 1px solid var(--border);
+                padding: 15px;
+            }
+
+            .trust-item:last-child {
+                border-bottom: none;
+            }
+
+            .intro,
+            .differentials,
+            .plans,
+            .testimonials,
+            .contact {
+                padding: 75px 0;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .plan {
+                padding: 30px 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="container nav">
+
+            <a href="#" class="logo">
+                B<span>.</span>Inglês
+            </a>
+
+            <nav class="menu">
+                <a href="#sobre">A B.Inglês</a>
+                <a href="#modalidades">Modalidades</a>
+                <a href="#planos">Planos</a>
+                <a href="#depoimentos">Depoimentos</a>
+
+                <a href="#contato" class="nav-btn">
+                    Aula experimental
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    Aulas particulares de inglês
+                </div>
+
+                <h1>
+                    Seu inglês para uma vida sem fronteiras.
+                </h1>
+
+                <p>
+                    Aulas particulares com professores nativos,
+                    personalizadas para seus objetivos, sua rotina
+                    e seu nível.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#contato" class="btn btn-primary">
+                        Agende sua aula experimental
+                    </a>
+
+                    <a href="#sobre" class="btn btn-outline">
+                        Conheça a B.Inglês
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TRUST ================= -->
+
+    <section class="trust">
+
+        <div class="container trust-grid">
+
+            <div class="trust-item">
+                <strong>Professores nativos</strong>
+                <span>Experientes e qualificados</span>
+            </div>
+
+            <div class="trust-item">
+                <strong>Aulas particulares</strong>
+                <span>Conteúdo personalizado</span>
+            </div>
+
+            <div class="trust-item">
+                <strong>Presencial ou online</strong>
+                <span>Escolha o que funciona para você</span>
+            </div>
+
+            <div class="trust-item">
+                <strong>TOEFL & IELTS</strong>
+                <span>Preparação para exames</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SOBRE ================= -->
+
+    <section class="intro" id="sobre">
+
+        <div class="container intro-grid">
+
+            <div class="intro-text">
+
+                <div class="section-label">
+                    Inglês feito para você
+                </div>
+
+                <h2>
+                    Mais do que aprender inglês. Aprenda a viver o mundo.
+                </h2>
+
+                <p>
+                    A B.Inglês conecta alunos a professores nativos,
+                    altamente qualificados e experientes no ensino
+                    da língua inglesa.
+                </p>
+
+                <p>
+                    As aulas são personalizadas de acordo com suas
+                    necessidades e objetivos, com foco em conversação,
+                    sem deixar a gramática de lado.
+                </p>
+
+                <div class="quote-line">
+                    Fale inglês com segurança para explorar novas
+                    oportunidades profissionais e pessoais.
+                </div>
+
+            </div>
+
+            <div class="intro-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1200&q=85"
+                    alt="Aula particular de inglês">
+
+                <div class="image-note">
+                    <strong>Uma experiência personalizada.</strong>
+                    <span>Seu ritmo. Seus objetivos. Seu inglês.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= OBJETIVOS ================= -->
+
+    <section class="objectives">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="section-label">
+                    Por que aprender inglês?
+                </div>
+
+                <h2>
+                    O mundo fala inglês.
+                    Esteja preparado.
+                </h2>
+
+                <p>
+                    Desenvolva seu inglês para situações que realmente
+                    fazem parte da sua vida.
+                </p>
+
+            </div>
+
+            <div class="objective-grid">
+
+                <article class="objective">
+
+                    <div class="objective-number">01</div>
+
+                    <h3>Negócios</h3>
+
+                    <p>
+                        Trabalhe e se comunique com pessoas
+                        de todo o planeta.
+                    </p>
+
+                </article>
+
+                <article class="objective">
+
+                    <div class="objective-number">02</div>
+
+                    <h3>Estudos</h3>
+
+                    <p>
+                        Prepare-se para TOEFL, IELTS e
+                        outros exames internacionais.
+                    </p>
+
+                </article>
+
+                <article class="objective">
+
+                    <div class="objective-number">03</div>
+
+                    <h3>Viagens</h3>
+
+                    <p>
+                        Aproveite suas viagens ao máximo,
+                        com mais autonomia e confiança.
+                    </p>
+
+                </article>
+
+                <article class="objective">
+
+                    <div class="objective-number">04</div>
+
+                    <h3>Amizades</h3>
+
+                    <p>
+                        Faça amigos pelo mundo e amplie
+                        seus horizontes.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DIFERENCIAIS ================= -->
+
+    <section class="differentials">
+
+        <div class="container differentials-grid">
+
+            <div>
+
+                <div class="section-label">
+                    O método B.Inglês
+                </div>
+
+                <h2>
+                    Aprenda com quem realmente fala inglês.
+                </h2>
+
+                <p style="color:var(--muted);">
+                    Professores nativos personalizam cada aula
+                    para que o aprendizado faça sentido para
+                    você e para seus objetivos.
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+
+                        <div class="feature-number">01</div>
+
+                        <div>
+                            <h3>Professores nativos e experientes</h3>
+
+                            <p>
+                                Profissionais altamente qualificados
+                                e com experiência no ensino.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <div class="feature-number">02</div>
+
+                        <div>
+                            <h3>Foco em conversação</h3>
+
+                            <p>
+                                Pratique constantemente para desenvolver
+                                segurança e confiança ao falar.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <div class="feature-number">03</div>
+
+                        <div>
+                            <h3>Aulas personalizadas</h3>
+
+                            <p>
+                                Conteúdo adaptado às suas necessidades,
+                                nível e objetivos.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="feature">
+
+                        <div class="feature-number">04</div>
+
+                        <div>
+                            <h3>TOEFL e IELTS</h3>
+
+                            <p>
+                                Preparação direcionada para exames
+                                internacionais.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="feature-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85"
+                    alt="Pessoas conversando em inglês">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MODALIDADES ================= -->
+
+    <section class="locations" id="modalidades">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="section-label" style="color:#e7c978;">
+                    Flexibilidade
+                </div>
+
+                <h2>
+                    Inglês onde você estiver.
+                </h2>
+
+                <p>
+                    Escolha o formato que melhor se adapta
+                    à sua rotina.
+                </p>
+
+            </div>
+
+            <div class="locations-grid">
+
+                <div class="location-card">
+
+                    <h3>Casa / Escritório</h3>
+
+                    <p>
+                        Os professores vão até você. Escolha
+                        o melhor dia e horário para suas aulas.
+                    </p>
+
+                </div>
+
+                <div class="location-card">
+
+                    <h3>Online</h3>
+
+                    <p>
+                        Aulas particulares pelo Skype, com
+                        uma experiência dinâmica e agradável.
+                    </p>
+
+                </div>
+
+                <div class="location-card">
+
+                    <h3>Starbucks</h3>
+
+                    <p>
+                        Ambientes diferentes podem estimular
+                        assuntos interessantes e tornar as aulas
+                        ainda mais descontraídas.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="cities" style="margin-top:55px;">
+
+                <span class="city">São Paulo</span>
+                <span class="city">Rio de Janeiro</span>
+                <span class="city">Niterói</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PLANOS ================= -->
+
+    <section class="plans" id="planos">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="section-label">
+                    Escolha sua rotina
+                </div>
+
+                <h2>
+                    Planos para diferentes momentos da sua vida.
+                </h2>
+
+                <p>
+                    Do horário fixo à liberdade de montar
+                    sua própria agenda.
+                </p>
+
+            </div>
+
+            <div class="plans-grid">
+
+                <div class="plan">
+
+                    <h3>Plano Especial</h3>
+
+                    <div class="plan-description">
+                        Dia e horário fixos durante todo o contrato.
+                    </div>
+
+                    <div class="plan-list">
+
+                        <li>
+                            Uma aula por semana
+                        </li>
+
+                        <li>
+                            Uma hora de duração
+                        </li>
+
+                        <li>
+                            Mesmo dia da semana
+                        </li>
+
+                        <li>
+                            Prática de conversação
+                        </li>
+
+                    </div>
+
+                    <div class="plan-full">
+
+                        <strong>Mensal · Trimestral · Semestral</strong>
+
+                        <p>
+                            Descontos para pagamento trimestral
+                            ou semestral.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="plan featured">
+
+                    <div class="plan-tag">
+                        Mais flexível
+                    </div>
+
+                    <h3>Plano Platinum</h3>
+
+                    <div class="plan-description">
+                        Dias e horários flexíveis.
+                    </div>
+
+                    <div class="plan-list">
+
+                        <li>
+                            Pacote de horas
+                        </li>
+
+                        <li>
+                            Agende conforme sua disponibilidade
+                        </li>
+
+                        <li>
+                            6 horas
+                        </li>
+
+                        <li>
+                            12 horas
+                        </li>
+
+                        <li>
+                            24 horas
+                        </li>
+
+                        <li>
+                            IELTS e TOEFL
+                        </li>
+
+                    </div>
+
+                    <div class="plan-full">
+
+                        <strong>
+                            Quanto mais conversação, mais barato fica.
+                        </strong>
+
+                        <p>
+                            Pagamento também no cartão de crédito.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div style="margin-top:20px; color:var(--muted); font-size:13px;">
+                <strong>Presencial a partir de R$ 452/mês</strong>
+                ·
+                <strong>Online a partir de R$ 355/mês</strong>
+                ·
+                Valores por mês no plano semestral.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DEPOIMENTOS ================= -->
+
+    <section class="testimonials" id="depoimentos">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="section-label">
+                    Alunos bilíngues
+                </div>
+
+                <h2>
+                    Inglês que faz diferença na vida real.
+                </h2>
+
+            </div>
+
+            <div class="testimonials-grid">
+
+                <article class="testimonial">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <blockquote>
+                        “O B. Inglês me ajudou muito em ter prazer
+                        e interesse na aprendizagem do inglês.
+                        O método do meu professor e a interatividade
+                        me ajudam a focar na aula.”
+                    </blockquote>
+
+                    <div class="person">
+
+                        <strong>Daniele Calixto</strong>
+
+                        <span>
+                            Gerente — Essilor
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="testimonial">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <blockquote>
+                        “Com as aulas particulares e muita conversação
+                        com professor americano, conquistei a fluência,
+                        segurança e confiança para falar com amigos e clientes.”
+                    </blockquote>
+
+                    <div class="person">
+
+                        <strong>Henry Yunes</strong>
+
+                        <span>
+                            Gerente — Osklen
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="testimonial">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <blockquote>
+                        “É sempre bom praticar constantemente,
+                        principalmente quando se tem conference calls
+                        com clientes estrangeiros.”
+                    </blockquote>
+
+                    <div class="person">
+
+                        <strong>Magno Maranhão</strong>
+
+                        <span>
+                            Advogado
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <div class="container cta-inner">
+
+            <div>
+
+                <h2>
+                    Seu próximo passo pode começar
+                    com uma conversa.
+                </h2>
+
+                <p>
+                    Agende sua aula experimental gratuita
+                    e descubra uma forma personalizada de
+                    aprender inglês.
+                </p>
+
+            </div>
+
+            <a href="#contato" class="btn btn-primary">
+                Agendar aula gratuita
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTATO ================= -->
+
+    <section class="contact" id="contato">
+
+        <div class="container contact-grid">
+
+            <div class="contact-info">
+
+                <div class="section-label">
+                    Comece agora
+                </div>
+
+                <h2>
+                    Agende sua aula experimental gratuita.
+                </h2>
+
+                <p>
+                    Conte-nos seus objetivos, sua experiência
+                    com o inglês e os melhores dias e horários
+                    para suas aulas.
+                </p>
+
+                <div class="phone">
+                    21 97437-3100
+                </div>
+
+                <div class="phone">
+                    21 3500-0441
+                </div>
+
+            </div>
+
+
+            <form>
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        placeholder="Nome e sobrenome"
+                        required>
+
+                    <input
+                        type="tel"
+                        placeholder="Telefone"
+                        required>
+
+                </div>
+
+                <div class="form-row">
+
+                    <input
+                        type="email"
+                        placeholder="E-mail"
+                        required>
+
+                    <input
+                        type="text"
+                        placeholder="Endereço">
+
+                </div>
+
+                <textarea
+                    placeholder="Conte-nos seus objetivos, suas experiências e os melhores dias e horários para suas aulas."></textarea>
+
+                <label style="font-size:12px;color:var(--muted);">
+                    <input type="checkbox" style="width:auto;margin-right:6px;">
+                    Concordo com os termos de uso e política de privacidade.
+                </label>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                    style="border:none;cursor:pointer;">
+                    Quero minha aula experimental
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <div class="footer-logo">
+                B<span>.</span>Inglês
+            </div>
+
+            <p>
+                Aulas particulares de inglês · Professores nativos
+            </p>
+
+            <p>
+                © 2026 B.Inglês
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
+```
